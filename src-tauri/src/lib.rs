@@ -1,4 +1,4 @@
-mod sleep;
+use tray_webview::sleep;
 mod audit;
 mod autotype;
 mod bridge;
