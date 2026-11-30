@@ -9,6 +9,8 @@ import {
   ask, attachFiles, attachmentTile, autotypeDialog, confirmDialog, forgotDialog, genDialog, importDialog, restoreDialog, masterDialog, newDialog, photoDialog, saveSettings, searchHelp, settingsDialog, shareDialog, twofaDialog, versionsDialog,
 } from './dialogs';
 import { Block, Inl, parse as parseMd, toggleLine } from './md';
+// The themed dropdown hands its keys to the page: keep them in the list, as the old one did (Esc closes only the list).
+addEventListener('keydown', (e) => { if ((e.target as Element).closest?.('option')) e.stopImmediatePropagation(); }, true);
 
 void masterDialog;
 const app = document.getElementById('app')!;
