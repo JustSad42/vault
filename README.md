@@ -4,6 +4,27 @@ A local-first password manager for Windows (Tauri 2, Rust and TypeScript). No ac
 
 **Install:** download `Vault_x.y.z_x64-setup.exe` from [Releases](../../releases/latest) and run it (per-user, no admin). The app updates itself from here: Settings > Updates, or automatically on start. Every update is checked against a signature key built into the app.
 
+![A login in Vault with its hidden password and a live one-time code](docs/screenshots/item.png)
+
+## How to use it
+
+1. Create a master password. Vault encrypts everything into one file on your PC.
+2. Press **New** for a login, card, note or other item, or **Import** from another password manager.
+3. Click a value to copy it, or press **Ctrl+K** to find anything.
+
+| | |
+|---|---|
+| ![Authenticator view with live one-time codes](docs/screenshots/authenticator.png) | ![Security center with a score and what to fix](docs/screenshots/security.png) |
+| **Authenticator:** live one-time codes. | **Security center:** weak, reused and expiring items. |
+| ![Quick find palette](docs/screenshots/quick-find.png) | ![Password generator](docs/screenshots/generator.png) |
+| **Quick find** (Ctrl+K). | **Generator:** passwords and passphrases. |
+| ![A saved card shown as a card graphic](docs/screenshots/card.png) | ![A Wi-Fi item with a QR code](docs/screenshots/wifi.png) |
+| **Cards** stay masked until you ask. | **Wi-Fi** items show a QR code to join. |
+| ![Light theme](docs/screenshots/light.png) |  |
+| Dark and **light** themes. |  |
+
+<sub>A throwaway vault with made-up items.</sub>
+
 ## What it does
 - **Items:** logins, cards, bank accounts, identities and addresses, documents (passport, ID: photos and PDFs), secure notes (Markdown with checklists), API keys, SSH keys, Wi-Fi (with QR code), passkeys.
 - **Find things:** a search language (`kind:card tag:work is:weak has:totp -old`), typo-tolerant, smart filters (weak, reused, old, no 2FA, no HTTPS, duplicates, expiring), automatic categories, folders, tags, favorites, bulk actions, Ctrl+K quick find (and Ctrl+Alt+K from anywhere).
